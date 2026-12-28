@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuoma · Tools for reporters</title>
+<meta name="description" content="Chuan Tian is building Wire Desk at Nuoma in Hangzhou. Follow a Chinese source through the edits that went into an English story.">
+<style>
+*{box-sizing:border-box}
+body{max-width:790px;margin:0 auto;padding:0 clamp(22px,5vw,48px) 34px;background:#faf9f3;color:#152e30;font:17px/1.55 system-ui,sans-serif}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:22px 0 12px;border-bottom:3px solid}
+header b{font:bold 32px Georgia,serif;letter-spacing:-1px}
+header span,footer{font-size:14px}
+h1{font:normal clamp(35px,6.5vw,62px)/1.05 Georgia,serif;letter-spacing:-.032em;margin:.32em 0}
+p{max-width:61ch}
+.k,time{font:600 14px/1.45 ui-monospace,monospace;color:#904321}
+.k{margin:30px 0 12px;letter-spacing:.04em}
+article{display:grid;grid-template-columns:92px 1fr;gap:10px;border-top:1px solid #b1bdb3;padding:13px 0}
+time{padding-top:3px}
+article b{font-variant-numeric:tabular-nums}
+a{color:#095850;text-underline-offset:4px}
+nav{justify-content:flex-start;gap:14px 24px;margin:14px 0 30px}
+nav a:first-child{background:#0d5350;color:#fff;text-decoration:none;padding:9px 15px}
+h2{font:normal 26px/1.22 Georgia,serif;margin:28px 0 10px}
+footer{margin-top:31px;padding-top:16px;border-top:1px solid #81928d}
+footer span{display:block}
+@media(max-width:480px){body{font-size:16px}article{grid-template-columns:78px 1fr;gap:6px}time{font-size:13px}header b{font-size:28px}}
+</style>
+</head>
+<body>
+<header><b>Nuoma</b><span lang="zh-CN">杭州诺码网络科技有限公司</span></header>
+<main>
+<p class="k">HANGZHOU &nbsp; / &nbsp; TOOLS FOR REPORTERS</p>
+<h1>What did the reporter see?</h1>
+<p>I'm Chuan Tian. I covered crypto in Asia for <a href="https://www.coindesk.com/author/chuan-tian">CoinDesk</a> and later wrote a daily newsletter in Chinese. When I send an editor a link, I want them to see the same page I read. A company can rewrite that page by the time the next shift starts.</p>
+<p>I started Nuoma in Hangzhou. My current project, Wire Desk, keeps each version of a release with the time it reached the desk. An editor can open a draft, go straight to the Chinese line behind it and see what changed later.</p>
+<nav aria-label="Prototype and data"><a href="https://tianchuan2017.github.io/wire-desk/">Try Wire Desk →</a><a href="https://github.com/tianchuan2017/wire-desk/tree/main/fixtures">Browse the source files</a></nav>
+<h2>A morning on the desk</h2>
+<article><time>08:30</time><div>The reporter saves a release and starts translating.</div></article>
+<article><time>09:05</time><div>The company changes the page. The link stays the same.</div></article>
+<article><time>09:15</time><div>The editor opens both copies to see what changed.</div></article>
+<h2>Which issue did this clipping come from?</h2>
+<p>With a newspaper scan, I start by looking for the date and the name of the paper. If someone has cropped them out, I want the software to leave those fields blank. I made <a href="https://github.com/tianchuan2017/print-check">Print Check</a> to see how well a document model does that.</p>
+<nav aria-label="Print Check"><a href="https://tianchuan2017.github.io/print-check/demo.mp4">Watch the demo</a><a href="https://tianchuan2017.github.io/print-check/report.pdf">Read the test results</a></nav>
+</main>
+<footer><div>Hangzhou Nuoma Network Technology Co., Ltd.<span>Chuan Tian · Founder &nbsp; / &nbsp; Hangzhou, China</span></div><a href="https://www.linkedin.com/in/chaosmostian">Contact Chuan</a></footer>
+</body>
+</html>
